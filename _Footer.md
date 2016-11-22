@@ -1,0 +1,1 @@
+Copyright (c) 2016 [**TheRacingLion**](https://github.com/TheRacingLion)
