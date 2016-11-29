@@ -17,6 +17,6 @@ Up top, you should see several tabs, first one is `Elements`, and next to it is 
 
 Once you are on the console section, type `localStorage.token` and then press `Enter`. You should see a string of numbers and letters appearing. This is your discord token. Copy it.
 
-### `DO NOT` SHARE THIS TOKEN WITH NO ONE. WITH THIS TOKEN PEOPLE GET ALMOST UNLIMITED ACCESS TO YOUR ACCOUNT. I AM NOT RESPONSIBLE FOR ANY MISUSE OF THIS TOKEN.
+> ### `DO NOT` SHARE THIS TOKEN WITH NO ONE. WITH THIS TOKEN PEOPLE GET ALMOST UNLIMITED ACCESS TO YOUR ACCOUNT. I AM NOT RESPONSIBLE FOR ANY MISUSE OF THIS TOKEN.
 
 ## 5. Once you have the token copied, just place it inside the `config.json` file in the `token` area and then follow the rest of the instructions to start the bot.
