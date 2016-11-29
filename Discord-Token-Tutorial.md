@@ -1,5 +1,3 @@
-# Discord Token Tutorial
-
 This will be a very simple tutorial on how to get your discord token. Let's get started!
 
 ## 1. Open your discord on browser
