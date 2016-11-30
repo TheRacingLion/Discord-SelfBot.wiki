@@ -2,7 +2,7 @@ This will be a very simple tutorial on how to get your discord token. Let's get 
 
 ## 1. Open your discord on browser
 
-Login into your discord account at https://discordapp.com/login to get started
+Login into your discord account at **https://discordapp.com/login** to get started
 
 ## 2. Open the developer tools in your discord browser
 
