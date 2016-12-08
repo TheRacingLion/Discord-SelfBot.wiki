@@ -1,5 +1,3 @@
-# Selfbot Commands
-
 Here is a list of the commands that come with the selfbot, and how to use them.
 
 ### `ban`
