@@ -14,7 +14,7 @@ Here is a list of the commands that come with the selfbot, and how to use them.
 
 > `eval self.user.username` will return your Discord username
 
-### `help`
+### `help` or `h`
 
 + Shows all command names in console. (Didnt see the need to add in a "real" help command since the commands themselfs are on seperate files and explained on each file)
 
