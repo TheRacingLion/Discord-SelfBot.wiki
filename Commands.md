@@ -1,0 +1,83 @@
+# Selfbot Commands
+
+Here is a list of the commands that come with the selfbot, and how to use them.
+
+### `ban`
+
++ Bans a user from a guild. Can input a mention or an ID. Can specify how many days of messages to delete. (**Needs "Ban Members" permisssion**)
+
+> `ban @user 3` will ban "user" and delete 3 days of their messages (Will only accept number of days between 1 - 9) (Default is 3)
+
+> `ban 83010416610906112` will ban the user with the ID inputed from the guild (will delete 3 days of messages since the default value is 3)
+
+### `eval`
+
++ Evaluates a snippet of javascript code.
+
+> `eval self.user.username` will return your Discord username
+
+### `help`
+
++ Shows all command names in console. (Didnt see the need to add in a "real" help command since the commands themselfs are on seperate files and explained on each file)
+
+> `help` will log to console all command names.
+
+### `kick`
+
++ Kicks a user from a guild. Can input a mention or an ID. (**Needs "Kick Members" permisssion**)
+
+> `kick @user` will kick "user" from the guild
+
+> `kick 83010416610906112` will kick the user with the ID inputed from the guild
+
+### `nick`
+
++ Edits your nickname in a guild. Leave blank to remove the current nick. (Needs "Change Nickname" permission)
+
+> `nick Boi` will set your nickname on that server to "Boi"
+
+> `nick` will reset your nickname on the current guild
+
+### `paste`
+
++ Copy-paste a meme text into chat. Options are: (Add your own in config/paste.json)
+  - edgyshit
+  - goodshit
+  - apache
+
+> `paste apache` will copy paste into chat the "I sexually Identify as an Attack Helicopter." text
+
+### `ping`
+
++ Edits the message to "Pong!" to check if the bot is online.
+
+> `ping` will edit the message to "Pong!" and give you the time of response
+
+### `playing`
+
++ Edit your playing game name. Leave blank to clear game.
++ Dont forget that when you edit your game with a selfbot you wont be able to see it, but other people will.
+
+> `playing nothing` will set your game as "nothing", meaning people will see on your profile **Playing nothing**
+
+> `playing` will reset your playing game
+
++ If you have auto game rotation set to "true", this command is pretty useless, cause if you use it, when the auto rotate comes, it will just override it. You can fix this by turning auto game rotation to false in config.json and then just setting a game yourself.
+
+### `prune`
+
++ Deletes messages sent by you from a channel. Need to specify a number of messages to delete.
+
+`prune 23` will delete 23 messages sent by you from that channel. (Supports PM's too)
+
+### `streaming`
+
++ Set your status as streaming cause why not.
+
+> `streaming something` will make you go live on twitch streaming "something"
+
+### `tag`
+
++ Tag parser, cause why not. Tags offer a lot of options, which I wouldnt be able to cover all in here, but I would only use it if I knew what I was doing
+
+> `tag this is a normal text but {fight} it has a replacement on it` will replace `{fight}` with a emote. This is one of the simplest kind of tags there is.
