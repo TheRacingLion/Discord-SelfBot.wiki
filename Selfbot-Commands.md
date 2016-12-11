@@ -28,6 +28,16 @@ Here is a list of the commands that come with the selfbot, and how to use them.
 
 > `kick 83010416610906112` will kick the user with the ID inputed from the guild
 
+### `me`
+
++ Quote you or someone else with cool discord embeds.
+
+> `me text` will quote some text without an author
+
+> `me user text` will quote text with you as the author
+
+> `me user @someone text` will quote text with someone else as the author
+
 ### `nick`
 
 + Edits your nickname in a guild. Leave blank to remove the current nick. (Needs "Change Nickname" permission)
