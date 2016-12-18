@@ -72,10 +72,11 @@ Anywhere on the command you can use `color=SOMECOLOR` which will allow you to se
 
 ### `paste`
 
-+ Copy-paste a meme text into chat. Options are: (Add your own in config/paste.json)
++ Copy-paste a meme text into chat. If an array is given it will choose one of its elements randomly. Options are: (Add your own in config/paste.json)
   - edgyshit
   - goodshit
   - apache
+  - tableflip (this one is an array of tableflip emojis to it will choose one randomly)
 
 > `paste apache` will copy paste into chat the "I sexually Identify as an Attack Helicopter." text
 
