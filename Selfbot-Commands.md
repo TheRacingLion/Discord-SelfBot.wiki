@@ -2,11 +2,13 @@ Here is a list of the commands that come with the selfbot, and how to use them.
 
 ### `ban`
 
-+ Bans a user from a guild. Can input a mention or an ID. Can specify how many days of messages to delete. (**Needs "Ban Members" permisssion**)
++ Bans a user from a guild. Can input a mention, ID or name. Can specify how many days of messages to delete. (**Needs "Ban Members" permisssion**)
 
 > `ban @user 3` will ban "user" and delete 3 days of their messages (Will only accept number of days between 1 - 9) (Default is 3)
 
 > `ban 83010416610906112` will ban the user with the ID inputed from the guild (will delete 3 days of messages since the default value is 3)
+
+> `ban someGuy` will ban the user with the name "someGuy" from the guild (less accurate if two members have the same name/nick, use with caution)
 
 ### `eval`
 
