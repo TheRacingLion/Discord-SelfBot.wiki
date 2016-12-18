@@ -10,6 +10,16 @@ Here is a list of the commands that come with the selfbot, and how to use them.
 
 > `ban someGuy` will ban the user with the name "someGuy" from the guild (less accurate if two members have the same name/nick, use with caution)
 
+### `emoji`
+
++ Add emojis from URL's, remove or list emojis from the current guild. (**Needs "Manage Emojis" permisssion**)
+
+> `emoji add potatos IMAGE_URL` will add an emoji to the current guild with the name "potatos" and with the IMAGE_URL as its image
+
+> `emoji remove :potatos:` will delete the emoji "potatos" from the guild (if there is one)
+
+> `emoji list` will list all the emojis in the guild
+
 ### `eval`
 
 + Evaluates a snippet of javascript code.
