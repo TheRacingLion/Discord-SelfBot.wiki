@@ -34,11 +34,13 @@ Here is a list of the commands that come with the selfbot, and how to use them.
 
 ### `kick`
 
-+ Kicks a user from a guild. Can input a mention or an ID. (**Needs "Kick Members" permisssion**)
++ Kicks a user from a guild. Can input a mention, ID or name. (**Needs "Kick Members" permisssion**)
 
 > `kick @user` will kick "user" from the guild
 
 > `kick 83010416610906112` will kick the user with the ID inputed from the guild
+
+> `kick someGuy` will kick the user with the name "someGuy" from the guild (less accurate if two members have the same name/nick, use with caution)
 
 ### `me`
 
