@@ -44,13 +44,23 @@ Here is a list of the commands that come with the selfbot, and how to use them.
 
 ### `me`
 
-+ Quote you or someone else with cool discord embeds.
++ Quote you or someone else with cool discord embeds. For user you can input a mention, and ID or a name.
 
 > `me text` will quote some text without an author
 
 > `me user text` will quote text with you as the author
 
-> `me user @someone text` will quote text with someone else as the author
+> `me user someGuy text` will quote text with someone else as the author
+
+Anywhere on the command you can use `color=SOMECOLOR` which will allow you to set a custom color for the embed, if no color is set, the embed color will be the default color set in the config file. All options for colors are:
+
++ `color=random` will randomly pick a color
+
++ `color=role` will get the color of the highest role the user mentioned or you have
+
++ `color=#2a3g4h` will allow you to set a custom color
+
++ `color=BASIC_COLOR_NAME` BASIC_COLOR_NAME are color names like: yellow, blue, gold, green
 
 ### `nick`
 
