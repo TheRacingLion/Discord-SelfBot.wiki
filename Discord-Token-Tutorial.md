@@ -28,3 +28,5 @@ Once you click on the link, a lot of info will appear, scroll down to where it s
 > ### `DO NOT` SHARE THIS TOKEN WITH NO ONE. WITH THIS TOKEN PEOPLE GET ALMOST UNLIMITED ACCESS TO YOUR ACCOUNT. I AM NOT RESPONSIBLE FOR ANY MISUSE OF THIS TOKEN.
 
 ## 5. Once you have the token copied, just place it inside the `config.json` file in the `token` area and then follow the rest of the instructions to start the bot.
+
+[Token Tutorial](http://i.imgur.com/UiAmOqM.png)
