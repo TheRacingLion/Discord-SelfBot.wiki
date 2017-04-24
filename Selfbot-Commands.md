@@ -108,9 +108,3 @@ Anywhere on the command you can use `color=SOMECOLOR` which will allow you to se
 + Set your status as streaming cause why not.
 
 > `streaming something` will make you go live on twitch streaming "something"
-
-### `tag`
-
-+ Tag parser, cause why not. Tags offer a lot of options, which I wouldnt be able to cover all in here, but I would only use it if I knew what I was doing
-
-> `tag this is a normal text but {fight} it has a replacement on it` will replace `{fight}` with a emote. This is one of the simplest kind of tags there is.
